@@ -4,18 +4,9 @@ This repository is Pablo's development workspace for contributing to [torchmil](
 
 It keeps the devcontainer configuration, experiments, useful scripts, documentation, and useful links together.
 
-## Open Tickets
+## Work overview
 
-- [#29 - [BUG] MultiheadSelfAttention still uses dropout in eval mode](https://github.com/Franblueee/torchmil/issues/29).
-- [#31 - [BUG] ProbSmoothAttentionPool regularization includes padded instances](https://github.com/Franblueee/torchmil/issues/31).
-- [#33 - [BUG] SmoothTop1SVM mean loss changes when identical samples are repeated](https://github.com/Franblueee/torchmil/issues/33).
-- [#36 - [BUG] DTFDMIL prediction changes when a bag is zero-padded and masked](https://github.com/Franblueee/torchmil/issues/36).
-- [#38 - [FEATURE] Support batches of variable-size bags in TransMIL](https://github.com/Franblueee/torchmil/issues/38).
-- [#40 - [BUG] CAMIL prediction changes when a bag is padded in a batch](https://github.com/Franblueee/torchmil/issues/40).
-
-## Closed Tickets
-
-## Open Pull Requests
+### Open pull requests
 
 - [#28 - Fix MultiheadSelfAttention still using dropout in eval mode](https://github.com/Franblueee/torchmil/pull/28): fixes [#29](https://github.com/Franblueee/torchmil/issues/29).
 - [#30 - Fix padding in ProbSmoothAttentionPool regularization](https://github.com/Franblueee/torchmil/pull/30): fixes [#31](https://github.com/Franblueee/torchmil/issues/31).
@@ -25,7 +16,14 @@ It keeps the devcontainer configuration, experiments, useful scripts, documentat
 - [#37 - Support masked batches of variable-size bags in TransMIL](https://github.com/Franblueee/torchmil/pull/37): fixes [#38](https://github.com/Franblueee/torchmil/issues/38).
 - [#39 - Fix CAMIL predictions changing with masked padding](https://github.com/Franblueee/torchmil/pull/39): fixes [#40](https://github.com/Franblueee/torchmil/issues/40).
 
-## Actioned Pull Requests
+### Open issues
+
+- [#29 - [BUG] MultiheadSelfAttention still uses dropout in eval mode](https://github.com/Franblueee/torchmil/issues/29).
+- [#31 - [BUG] ProbSmoothAttentionPool regularization includes padded instances](https://github.com/Franblueee/torchmil/issues/31).
+- [#33 - [BUG] SmoothTop1SVM mean loss changes when identical samples are repeated](https://github.com/Franblueee/torchmil/issues/33).
+- [#36 - [BUG] DTFDMIL prediction changes when a bag is zero-padded and masked](https://github.com/Franblueee/torchmil/issues/36).
+- [#38 - [FEATURE] Support batches of variable-size bags in TransMIL](https://github.com/Franblueee/torchmil/issues/38).
+- [#40 - [BUG] CAMIL prediction changes when a bag is padded in a batch](https://github.com/Franblueee/torchmil/issues/40).
 
 ## Setup
 
